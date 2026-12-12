@@ -2,8 +2,8 @@
   "author": "Martin Nabhan",
   "description": "An Apollo Server integration for use with Next.js",
   "devDependencies": {
-    "@apollo/server": "5.5.4",
-    "@apollo/server-integration-testsuite": "5.5.4",
+    "@apollo/server": "6.0.0",
+    "@apollo/server-integration-testsuite": "6.0.0",
     "@changesets/changelog-github": "2.0.1",
     "@changesets/cli": "3.1.0",
     "@types/jest": "30.0.0",
@@ -42,7 +42,7 @@
   "main": "dist/index.js",
   "name": "@as-integrations/next",
   "peerDependencies": {
-    "@apollo/server": "^5.0.0",
+    "@apollo/server": "^5.0.0 || ^6.0.0",
     "next": "^12.0.0 || ^13.0.0 || ^14.0.0 || ^15.0.0 || ^16.0.0"
   },
   "repository": {
