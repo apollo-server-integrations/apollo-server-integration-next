@@ -17,8 +17,8 @@
     "next14": "npm:next@14.2.35",
     "next15": "npm:next@15.5.23",
     "next16": "npm:next@16.5.3",
-    "oxfmt": "0.83.0",
-    "oxlint": "1.98.0",
+    "oxfmt": "0.84.0",
+    "oxlint": "1.99.0",
     "typescript": "7.1.2",
     "wireit": "0.15.0"
   },
